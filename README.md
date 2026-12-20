@@ -13,7 +13,7 @@ A geospatial analysis project evaluating land suitability from multi-layer raste
 ## Architecture
 
 ```mermaid
-flowchart LR
+flowchart TD
     R[Raster Datasets] --> IO[rasterio Ingestion]
     IO --> NP[numpy Spatial Scoring]
     NP --> VIZ[Suitability Visualization]
